@@ -38,16 +38,6 @@ if ('IntersectionObserver' in window && revealEls.length) {
   revealEls.forEach((el) => el.classList.add('in'));
 }
 
-// Contact form (front-end only — wire to a backend or form service later)
-const form = document.querySelector('#contact-form');
-if (form) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const note = form.querySelector('.form-note');
-    if (note) {
-      note.textContent = 'Thank you — we’ll be in touch shortly. (Demo form: connect to your booking/email system to go live.)';
-      note.hidden = false;
-    }
-    form.reset();
-  });
-}
+// Contact form submits to Netlify Forms (data-netlify="true") via normal POST.
+// No JS interception needed — Netlify captures the submission and shows a
+// success page. To handle it inline instead, add an AJAX handler here.
