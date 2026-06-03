@@ -149,7 +149,7 @@ p { color: var(--ink-soft); }
 .nav-toggle span { display: block; width: 26px; height: 2px; background: var(--ink); margin: 5px 0; transition: var(--transition); }
 
 @media (max-width: 940px) {
-  .nav-links, .nav-cta .btn { display: none; }
+  .nav-links { display: none; }
   .nav-toggle { display: block; }
   .nav-links.open {
     display: flex; flex-direction: column; align-items: flex-start; gap: 1.1rem;
@@ -157,7 +157,6 @@ p { color: var(--ink-soft); }
     background: #fff; padding: 1.5rem; border-bottom: 1px solid var(--line);
     box-shadow: var(--shadow-soft);
   }
-  .nav-links.open .btn { display: inline-flex; }
 }
 
 /* ---------- Hero ---------- */
