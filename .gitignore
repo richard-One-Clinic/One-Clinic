@@ -1,0 +1,13 @@
+# Local editor / harness settings
+.claude/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Netlify
+.netlify/
+
+# Dependencies (if Node is added later)
+node_modules/
